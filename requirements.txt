@@ -4,3 +4,8 @@ pillow
 qrcode
 rapidfuzz
 reportlab
+streamlit
+opencv-python-headless
+numpy
+reportlab
+Pillow
